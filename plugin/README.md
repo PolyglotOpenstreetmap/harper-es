@@ -60,7 +60,8 @@ Measured on 26 December 2026 with `harper-plugin-host`: the module is 44.2 MB (1
 compressed). The first load compiles it in about 4 s; loading it from the cache after that takes
 about 45 ms, the first check 40 ms and a short sentence after that less than 1 ms.
 
-To release: set `version` in `Cargo.toml` and push a tag `plugin-v` + that version.
+To release: set `version` in `Cargo.toml`, then push a tag `plugin-v` + that version or publish a
+release with that tag on GitHub. The release workflow adds the files.
 
 ## Known differences from hunspell
 
