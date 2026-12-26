@@ -1,0 +1,12 @@
+expr main (a pesar que)
+
+let message "The expression is `a pesar de que`."
+let messageEs "La expresión es `a pesar de que`."
+let description "Corrects `a pesar que` to `a pesar de que`."
+let descriptionEs "Corrige `a pesar que` en `a pesar de que`."
+let kind "Grammar"
+let becomes "a pesar de que"
+
+test "Salió a pesar que llovía." "Salió a pesar de que llovía."
+allows "Salió a pesar de que llovía."
+allows "Empezó a pesar las peras."

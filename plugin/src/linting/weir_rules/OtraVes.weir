@@ -1,0 +1,12 @@
+expr main <([otra, tal, cada, una, rara, primera, última] ves), (ves)>
+
+let message "`Ves` comes from `ver`; the noun is `vez`."
+let messageEs "`Ves` es del verbo `ver`; aquí es `vez`."
+let description "Corrects `otra ves` and `tal ves` to `otra vez` and `tal vez`."
+let descriptionEs "Corrige `otra ves` y `tal ves` en `otra vez` y `tal vez`."
+let kind "Spelling"
+let becomes "vez"
+
+test "Llegó tarde otra ves." "Llegó tarde otra vez."
+allows "Llegó tarde otra vez."
+allows "Tal como lo ves, así es."

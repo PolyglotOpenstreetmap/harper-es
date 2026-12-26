@@ -1,0 +1,12 @@
+expr main (va haber)
+
+let message "An `a` is missing: `va a haber`."
+let messageEs "Falta una `a`: `va a haber`."
+let description "Corrects `va haber` to `va a haber`."
+let descriptionEs "Corrige `va haber` en `va a haber`."
+let kind "Grammar"
+let becomes "va a haber"
+
+test "Mañana va haber fiesta." "Mañana va a haber fiesta."
+allows "Mañana va a haber fiesta."
+allows "Tiene que haber fiesta."

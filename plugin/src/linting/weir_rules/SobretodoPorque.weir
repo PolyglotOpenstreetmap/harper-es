@@ -1,0 +1,12 @@
+expr main <(sobretodo [porque, cuando, en, si, por, el, la, los, las, para, con]), (sobretodo)>
+
+let message "`Sobretodo` is a coat; `especially` is `sobre todo`."
+let messageEs "Un `sobretodo` es un abrigo; aquí es `sobre todo`."
+let description "Corrects `sobretodo` to `sobre todo` where it is not the coat."
+let descriptionEs "Corrige `sobretodo` en `sobre todo` cuando no es el abrigo."
+let kind "WordChoice"
+let becomes "sobre todo"
+
+test "Me gusta, sobretodo porque es barato." "Me gusta, sobre todo porque es barato."
+allows "Me gusta, sobre todo porque es barato."
+allows "Llevaba un sobretodo gris."

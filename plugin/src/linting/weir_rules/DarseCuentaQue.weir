@@ -1,0 +1,13 @@
+expr main <([doy, das, da, damos, dan, di, dio, dimos, dieron, daba, dar, darse, darte, darme, dando, dado] cuenta que), (cuenta que)>
+
+let message "One realises `de` something: `darse cuenta de que`."
+let messageEs "Uno se da cuenta `de` algo: `darse cuenta de que`."
+let description "Corrects `me doy cuenta que` to `me doy cuenta de que`."
+let descriptionEs "Corrige `me doy cuenta que` en `me doy cuenta de que`."
+let kind "Grammar"
+let becomes "cuenta de que"
+
+test "Me doy cuenta que es tarde." "Me doy cuenta de que es tarde."
+allows "Me doy cuenta de que es tarde."
+allows "Ten en cuenta que es tarde."
+allows "Me cuenta que es tarde."

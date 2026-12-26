@@ -1,0 +1,12 @@
+expr main (más mejor)
+
+let message "`Mejor` already means `más bueno`."
+let messageEs "`Mejor` ya significa `más bueno`."
+let description "Corrects `más mejor` to `mejor`."
+let descriptionEs "Corrige `más mejor` en `mejor`."
+let kind "Redundancy"
+let becomes "mejor"
+
+test "Este es más mejor." "Este es mejor."
+allows "Este es mucho mejor."
+allows "Este es más bueno."

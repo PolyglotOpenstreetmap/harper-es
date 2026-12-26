@@ -1,0 +1,12 @@
+expr main (de motu propio)
+
+let message "The Latin phrase is `motu proprio`, without `de`."
+let messageEs "La locución latina es `motu proprio`, sin `de`."
+let description "Corrects `de motu propio` to `motu proprio`."
+let descriptionEs "Corrige `de motu propio` en `motu proprio`."
+let kind "Eggcorn"
+let becomes "motu proprio"
+
+test "Dimitió de motu propio." "Dimitió motu proprio."
+allows "Dimitió motu proprio."
+allows "Lo hizo con su propio dinero."

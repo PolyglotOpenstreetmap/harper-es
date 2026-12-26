@@ -1,0 +1,12 @@
+expr main (contra más)
+
+let message "Write `cuanto más`; `contra más` is colloquial."
+let messageEs "Se escribe `cuanto más`; `contra más` es coloquial."
+let description "Corrects `contra más` to `cuanto más`."
+let descriptionEs "Corrige `contra más` en `cuanto más`."
+let kind "WordChoice"
+let becomes "cuanto más"
+
+test "Contra más come, más quiere." "Cuanto más come, más quiere."
+allows "Cuanto más come, más quiere."
+allows "Jugó contra el más fuerte."

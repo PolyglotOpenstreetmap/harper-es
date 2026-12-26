@@ -1,0 +1,12 @@
+expr main (la primer vez)
+
+let message "`Vez` is feminine: `la primera vez`."
+let messageEs "`Vez` es femenino: `la primera vez`."
+let description "Corrects `la primer vez` to `la primera vez`."
+let descriptionEs "Corrige `la primer vez` en `la primera vez`."
+let kind "Agreement"
+let becomes "la primera vez"
+
+test "Es la primer vez que viene." "Es la primera vez que viene."
+allows "Es la primera vez que viene."
+allows "El primer día vino."

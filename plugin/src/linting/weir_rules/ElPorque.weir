@@ -1,0 +1,12 @@
+expr main (el porque de)
+
+let message "As a noun it is `el porqué`."
+let messageEs "Como sustantivo se escribe `el porqué`."
+let description "Corrects `el porque de` to `el porqué de`."
+let descriptionEs "Corrige `el porque de` en `el porqué de`."
+let kind "Spelling"
+let becomes "el porqué de"
+
+test "No sé el porque de su enfado." "No sé el porqué de su enfado."
+allows "No sé el porqué de su enfado."
+allows "No vino él, porque de noche no conduce."

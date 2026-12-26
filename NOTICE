@@ -1,0 +1,75 @@
+harper-es — Spanish for Harper
+==============================
+
+This repository combines three licences, file by file.
+
+
+Dictionary data — Mozilla Public License 1.1
+--------------------------------------------
+
+    data/dictionary.dict
+    data/annotations.json
+
+These files are GENERATED from the Spanish spelling dictionaries of RLA-ES,
+"Recursos lingüísticos abiertos del español"
+<https://github.com/sbosio/rla-es>, in the form in which
+LibreOffice/dictionaries <https://github.com/LibreOffice/dictionaries>
+publishes them, one per country (es/es_*.aff and es/es_*.dic):
+
+    Copyright (c) Santiago Bosio, who began the dictionaries and coordinates
+    them, and the RLA-ES contributors. Their README names them.
+
+RLA-ES offers them under the GNU GPL version 3 or later, the GNU LGPL version 3
+or later, or the Mozilla Public License version 1.1 or later, at the user's
+choice. This repository uses them under the MPL 1.1, and the generated files
+stay under it. Full text: LICENSE-MPL-1.1
+
+What was changed: the dictionaries of all countries were merged into one, and
+their affix rules rewritten in the format of Harper's dictionaries, by
+scripts/build_data.py. The words in data/supplement.tsv were added. That script
+and the source it names are the source code form of the data in the module.
+
+The dictionary is the work of RLA-ES. This repository translates it into files
+the plugin can read. RLA-ES has not reviewed or endorsed the result.
+
+
+Frequency classes — Creative Commons Attribution-ShareAlike 4.0
+---------------------------------------------------------------
+
+    data/frequency/classes.tsv
+
+This file assigns word forms one of three frequency classes, used to put common
+words first among spelling suggestions. The classes are derived from the Spanish
+OpenSubtitles frequency list of hermitdave/FrequencyWords
+<https://github.com/hermitdave/FrequencyWords> (content/2018/es/es_full.txt),
+whose content is licensed under CC BY-SA 4.0
+<https://creativecommons.org/licenses/by-sa/4.0/>. The counts were reduced to
+rank classes and only forms in the word list were kept. See
+data/frequency/README.md. Full text: LICENSE-CC-BY-SA-4.0
+
+
+Code — Apache License 2.0
+-------------------------
+
+    scripts/, Makefile, plugin/, .github/, docs/, data/supplement.tsv
+
+Full text: LICENSE-APACHE-2.0
+
+Parts of it come from other projects under the same licence:
+
+  - sk-spell/harper-sk <https://github.com/sk-spell/harper-sk>, copyright 2026
+    Branislav Klocok: scripts/expand.py, and the structure and much of the code
+    of the other scripts, the Makefile, the workflows and the plugin. Changed
+    for Spanish.
+  - Dronakurl/harper-german <https://github.com/Dronakurl/harper-german>:
+    plugin/src/spell/compact_dict.rs and plugin/src/wasm_support.rs (by way of
+    harper-sk).
+
+
+The built module
+----------------
+
+harper-es.wasm contains the dictionary data and the frequency classes, so every
+copy of it, and every package that carries it, contains material under all three
+licences. Pass this notice and the licence texts on with it. The releases have
+them next to the module.

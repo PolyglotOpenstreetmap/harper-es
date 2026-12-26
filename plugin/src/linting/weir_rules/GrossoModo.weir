@@ -1,0 +1,12 @@
+expr main (a grosso modo)
+
+let message "The Latin phrase takes no `a`: `grosso modo`."
+let messageEs "La locución latina no lleva `a`: `grosso modo`."
+let description "Corrects `a grosso modo` to `grosso modo`."
+let descriptionEs "Corrige `a grosso modo` en `grosso modo`."
+let kind "Eggcorn"
+let becomes "grosso modo"
+
+test "Son, a grosso modo, cien." "Son, grosso modo, cien."
+allows "Son, grosso modo, cien."
+allows "Lo hizo a su modo."

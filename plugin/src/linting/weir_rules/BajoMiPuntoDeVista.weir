@@ -1,0 +1,12 @@
+expr main (bajo mi punto de vista)
+
+let message "One looks `desde` a point of view."
+let messageEs "Se mira `desde` un punto de vista, no `bajo` él."
+let description "Corrects `bajo mi punto de vista` to `desde mi punto de vista`."
+let descriptionEs "Corrige `bajo mi punto de vista` en `desde mi punto de vista`."
+let kind "WordChoice"
+let becomes "desde mi punto de vista"
+
+test "Bajo mi punto de vista, no." "Desde mi punto de vista, no."
+allows "Desde mi punto de vista, no."
+allows "Vive bajo mi casa."

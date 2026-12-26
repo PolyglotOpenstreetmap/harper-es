@@ -1,0 +1,12 @@
+expr main [(detrás mío), (detrás mía)]
+
+let message "An adverb takes no possessive: `detrás de mí`."
+let messageEs "Un adverbio no lleva posesivo: `detrás de mí`."
+let description "Corrects `detrás mío` to `detrás de mí`."
+let descriptionEs "Corrige `detrás mío` en `detrás de mí`."
+let kind "Grammar"
+let becomes "detrás de mí"
+
+test "Venía detrás mío." "Venía detrás de mí."
+allows "Venía detrás de mí."
+allows "Es amigo mío."

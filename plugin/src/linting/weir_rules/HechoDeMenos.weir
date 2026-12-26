@@ -1,0 +1,12 @@
+expr main <([te, lo, la, os, los, las, se, le] hecho de menos), (hecho de menos)>
+
+let message "This is the verb `echar`: `te echo de menos`."
+let messageEs "Es el verbo `echar`: `te echo de menos`."
+let description "Corrects `te hecho de menos` to `te echo de menos`."
+let descriptionEs "Corrige `te hecho de menos` en `te echo de menos`."
+let kind "WordChoice"
+let becomes "echo de menos"
+
+test "Te hecho de menos." "Te echo de menos."
+allows "Te echo de menos."
+allows "Lo he hecho de menos a más."
